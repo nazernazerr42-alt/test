@@ -1,0 +1,24 @@
+hgsdkl;svknvs;ofiafsddf,sdd.d,ddoweffklsdfkwefowfddfldlmdfk;ewokel;sgs;l
+fsmlfsfowfw
+dds;dfllwe;woe
+fdlfjwpowejfjsdjfl;ak;dflalsdkfweeddkfaksdfopweufjsf
+sdfsddfjiweehfw9pqeuf;asdfk
+sdfjhlflifw
+ddffsjkdaewufhowe
+dfsjwneupqfls;dkfnsajfweoijlksfewuew
+
+ fshidfo adkfhioweff  sakfhiewwfnf dskfhasiewl;;A;; 
+ AS DSFKJEIF  KKI
+ #INCLUCDE IOSTERAM
+ FUNCTION MAIN()
+ {
+    INT VOID
+    #INCLUDE USING NAMESAPCE STF 
+    VOID MAIN ()
+
+    {
+        INT X=0;
+        CIN<<X;
+        COUT<<"HELLO WORLD"
+    }
+ }
